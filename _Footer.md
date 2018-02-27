@@ -1,1 +1,1 @@
-This is afortter
+This is a footer.
